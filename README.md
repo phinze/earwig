@@ -1,5 +1,7 @@
 # sophon
 
+> **Retired, November 2026.** Sophon was an experiment in relaying agent notifications and replies through a phone-friendly web UI. It never quite took off, and Rex and the rig radar ended up covering what it was for. It no longer runs anywhere, its hosted data has been deleted, and the repo is archived for reference.
+
 A notification and response relay for Claude Code, Codex, and Antigravity CLI sessions. Sophon tracks agents running in tmux, shows their conversations in a phone-friendly web UI, and sends responses back with `tmux send-keys`.
 
 ## How it works
